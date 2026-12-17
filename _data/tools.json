@@ -1643,6 +1643,14 @@
     "featured": false
   },
   {
+    "name": "Sternzeichenrechner Geburtshoroskop",
+    "url": "https://sternzeichenrechner.de/geburtshoroskop-berechnen",
+    "description": "German-language birth chart calculator that shows planets, ascendant and twelve houses as a clickable chart from date, time and place of birth.",
+    "category": "Calculator Tools",
+    "pricing": "Freemium",
+    "featured": false
+  },
+  {
     "category": "Image Tools",
     "description": "Split one photo into multiple parts (grid, rows/columns or custom slices) directly in your browser - free, no sign-up, no watermark.",
     "featured": false,
